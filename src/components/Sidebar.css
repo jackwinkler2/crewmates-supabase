@@ -1,0 +1,19 @@
+.sidebar {
+  width: 175px;
+  height: 100vh;
+  background-color: #5e5d5d;
+  color: white;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+a{
+    color: white;
+}

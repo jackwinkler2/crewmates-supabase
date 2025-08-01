@@ -1,0 +1,96 @@
+/* CreateCrewmate.css */
+
+.create-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+.crew-img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+.crewmate-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.input-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.crewmate-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+  gap: 0.3rem;
+  flex: 1;
+  min-width: 150px;
+}
+
+.crewmate-form input {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #2c2c2c;
+  color: white;
+}
+
+.color-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex: 1;
+  min-width: 150px;
+}
+
+.color-options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: 0.3rem;
+}
+
+.color-text-option {
+  cursor: pointer;
+  padding: 0.4rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.color-text-option:hover {
+  background-color: #333;
+}
+
+.selected-text {
+  background-color: #4caf50;
+  font-weight: bold;
+}
+
+.crewmate-form button {
+  padding: 0.7rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #4caf50;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+  max-width: 200px;
+  align-self: center;
+}
+
+.crewmate-form button:hover {
+  background-color: #45a049;
+}
