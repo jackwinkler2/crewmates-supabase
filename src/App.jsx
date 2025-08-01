@@ -4,6 +4,7 @@ import HomePage from "./components/Home"
 import CreateCrewmate from './components/CreateCrewmate'
 import CrewmateGallery from './components/CrewmateGallery'
 import Sidebar from './components/Sidebar'
+import UpdateCrewmate from './components/UpdateCrewmate'
 
 function App() {
 
@@ -16,6 +17,7 @@ function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/create" element={<CreateCrewmate />} />
             <Route path="/gallery" element={<CrewmateGallery />} />
+            <Route path="/edit/:id" element={<UpdateCrewmate />} />
           </Routes>
         </div>
       </div>

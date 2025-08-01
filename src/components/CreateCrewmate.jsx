@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import './CreateCrewmate.css';
 import CrewImg from '../assets/homeimg.png';
+import { supabase } from '../supabaseClient'
 
 const colorOptions = ['Red', 'Blue', 'Green', 'Yellow', 'Pink', 'Black'];
 
@@ -9,10 +10,30 @@ const CreateCrewmate = () => {
   const [speed, setSpeed] = useState('');
   const [color, setColor] = useState('');
 
-  const handleCreate = () => {
-    console.log('Creating crewmate:', { name, speed, color });
-    // Supabase integration to come later
-  };
+const handleCreate = async () => {
+  if (!name || !speed || !color) {
+    alert('Please fill out all fields.');
+    return;
+  }
+
+  const { data, error } = await supabase
+    .from('crewmates') // Replace with your actual table name if different
+    .insert([
+      { name, speed, color }
+    ]);
+
+  if (error) {
+    console.error('Error creating crewmate:', error.message);
+    alert('Something went wrong!');
+  } else {
+    console.log('Crewmate created:', data);
+    alert('Crewmate created!');
+    // Clear form
+    setName('');
+    setSpeed('');
+    setColor('');
+  }
+};
 
   return (
     <div className="create-container">
